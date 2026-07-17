@@ -7,7 +7,9 @@
 <p align="center">A Claude Code skill that stops your agent from re-discovering your own codebase every single session.</p>
 
 <p align="center">
-  <a href="https://x.com/intent/follow?screen_name=howmindswork">Follow on X for more free skills</a>
+  <a href="https://x.com/intent/follow?screen_name=REPLACE_ME">Follow on X for more free skills</a>
+  ·
+  <a href="https://github.com/howmindswork">More skills from this account</a>
 </p>
 
 ---
@@ -49,4 +51,4 @@ MIT. Take it, adapt it, ship it.
 
 ---
 
-<p align="center">More free Claude Code skills coming from this account. <a href="https://x.com/intent/follow?screen_name=howmindswork">Follow along</a>.</p>
+<p align="center">More free Claude Code skills coming from this account. <a href="https://x.com/intent/follow?screen_name=REPLACE_ME">Follow along on X</a> or <a href="https://github.com/howmindswork">star our other repos</a>.</p>
