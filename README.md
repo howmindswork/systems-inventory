@@ -1,31 +1,52 @@
-# systems-inventory
+<p align="center">
+  <img src="hero.png" width="100%" alt="systems-inventory: one file, every system">
+</p>
 
-A Claude Code skill that stops your agent from re-discovering your own codebase every session.
+<h1 align="center">systems-inventory</h1>
+
+<p align="center">A Claude Code skill that stops your agent from re-discovering your own codebase every single session.</p>
+
+<p align="center">
+  <a href="https://x.com/intent/follow?screen_name=howmindswork">Follow on X for more free skills</a>
+</p>
+
+---
+
+Sounds small. It isn't. If you've built more than a couple of bots or automations, you already know the tax: opening a fresh Claude Code session and re-explaining what you have, every time, forever.
 
 ## The problem
 
-Every new Claude Code session starts blank. If you've built a bunch of bots, scripts, or automations, the agent has to re-explore your repo (or you have to re-explain) every single time you ask "what do we have running" or "can we reuse the X bot for this."
-
-That's wasted tokens and wasted time, every session, forever.
+Every new session starts blank. Ask "what do we have running" and your agent goes exploring your repo from scratch, burning tokens and time it didn't need to burn, to rediscover things it already figured out last week.
 
 ## The fix
 
 One skill, one file:
 
-- `SKILL.md` triggers whenever you say things like "look at all our systems," "what do we have," or "reuse an existing automation."
-- It points the agent at a single `SYSTEMS.md` inventory file instead of letting it re-explore.
-- The skill instructs the agent to keep `SYSTEMS.md` updated itself, at the end of any session where something changed. You never touch it by hand.
+- `SKILL.md` triggers on things like "look at all our systems," "what do we have," or "reuse an existing automation."
+- It points the agent at a single `SYSTEMS.md` inventory instead of letting it re-explore.
+- The skill tells the agent to keep `SYSTEMS.md` updated itself, at the end of any session where something changed. You never touch it by hand.
 
-## Install
+## Quickstart
 
-1. Copy `.claude/skills/systems-inventory/` into your own project (or `~/.claude/skills/` for a global skill).
-2. Create your own `SYSTEMS.md` next to `SKILL.md` (start empty, or ask Claude to build the first version by scanning your repo once).
-3. Done. Next session, say "look at all our systems" and it just knows.
+```bash
+# copy the skill into your project (or ~/.claude/skills for global use)
+cp -r .claude/skills/systems-inventory ~/.claude/skills/
+
+# create your own SYSTEMS.md next to it (empty is fine, or ask Claude
+# to build the first version by scanning your repo once)
+touch ~/.claude/skills/systems-inventory/SYSTEMS.md
+```
+
+Next session, say "look at all our systems." It just knows.
 
 ## Why this matters
 
-If you're running more than a couple of automations, you already know the tax: explaining your own stack to your own agent, over and over. This skill turns that into a one-time cost.
+Every re-explanation is wasted tokens and wasted time. This skill turns a recurring cost into a one-time setup.
 
 ## License
 
 MIT. Take it, adapt it, ship it.
+
+---
+
+<p align="center">More free Claude Code skills coming from this account. <a href="https://x.com/intent/follow?screen_name=howmindswork">Follow along</a>.</p>
